@@ -268,7 +268,7 @@
       outEl.innerHTML = `
         <div class="empty-state">
           <h3>一致する流行語が見つかりませんでした</h3>
-          <p>検索キーワードや年代・分野のフィルターを変更してお試しください。</p>
+          <p>検索キーワードか年代・分野のフィルターを変更</p>
           <button type="button" class="btn btn-outline" id="empty-reset-btn">すべての条件をリセット</button>
         </div>
       `;
@@ -612,16 +612,16 @@
 
     if (quizIndex >= quizQuestions.length) {
       let rank = "ことば見習い";
-      let comment = "年別アーカイブを振り返って、懐かしい流行語を再発見してみましょう！";
+      let comment = "年別アーカイブで流行語を振り返ろう";
       if (quizScore >= 9) {
         rank = "現代用語マスター";
-        comment = "昭和・平成・令和の世相を知り尽くした圧倒的な知識量です！";
+        comment = "昭和・平成・令和の世相を知り尽くしている";
       } else if (quizScore >= 7) {
         rank = "時代ウォッチャー";
-        comment = "各年代のトピックをしっかり押さえています。素晴らしい成績です！";
+        comment = "各年代のトピックを押さえている";
       } else if (quizScore >= 5) {
         rank = "流行語コレクター";
-        comment = "記憶に残る名フレーズの数々をよく覚えていますね！";
+        comment = "名フレーズをよく覚えている";
       }
 
       container.innerHTML = `
@@ -629,7 +629,7 @@
           <span class="quiz-rank-badge">称号：${escHtml(rank)}</span>
           <p class="quiz-final-score">${quizScore} / ${quizQuestions.length}</p>
           <p style="margin:0 0 20px;color:var(--ink-2);">${escHtml(comment)}</p>
-          <button type="button" class="btn btn-primary" id="quiz-restart-btn">新しい10問に挑戦する</button>
+          <button type="button" class="btn btn-primary" id="quiz-restart-btn">新しい10問に挑戦</button>
         </div>
       `;
       document.getElementById("quiz-restart-btn").addEventListener("click", startQuiz);
